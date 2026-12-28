@@ -14,7 +14,7 @@ B.Side · 차준영 | 배포판 1.0.2 · 서체 1.001
 
 ## 설치
 
-기존 버전을 사용 중이라면 먼저 삭제하고, [`fonts/`](fonts/) 폴더에서 원하는 TTF 파일을 받아 설치하세요.
+[최신 릴리스](https://github.com/postmindcorp-create/gyeol-sans/releases/latest)에서 `GyeolSans-v1.0.2.zip`을 받아 압축을 푸세요. 기존 버전을 사용 중이라면 먼저 삭제하고, 원하는 TTF 파일을 설치하세요. 굵기 하나만 필요하면 `fonts/` 폴더에서 개별 파일도 받을 수 있습니다.
 Windows에서는 파일을 우클릭해 ‘설치’를, macOS에서는 더블클릭해 ‘서체 설치’를 선택하세요.
 사용 중인 프로그램을 다시 열고 Gyeol Sans를 검색하세요.
 
